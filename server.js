@@ -63,6 +63,6 @@ app.delete("/users/:id", async (req, res) => {
 });
 
 // Start server
-app.listen(8000, () => {
+app.listen(6000, () => {
   console.log("Server running on http://localhost:3000 🚀");
 });

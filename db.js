@@ -12,7 +12,7 @@ const connectDB = async () => {
   }
 };
 
-// Create Schema
+// Create Schema for test
 const userSchema = new mongoose.Schema({
   name: String,
   email: String,
